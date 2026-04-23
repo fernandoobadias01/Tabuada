@@ -1,0 +1,1 @@
+Este projeto em HTML e JavaScript gera a tabuada de um número informado pelo usuário. Após digitar um valor válido, um laço while exibe os cálculos de 1 a 10 na tela. Caso o valor não seja numérico, o sistema mostra um alerta solicitando apenas números.
